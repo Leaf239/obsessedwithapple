@@ -1,0 +1,7 @@
+[
+  {
+    "note": "The review UI uses items.js so it works from file://. Keep this manifest only as a machine-readable index.",
+    "itemsFile": "items.js",
+    "itemCount": 23
+  }
+]
